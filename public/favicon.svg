@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <!-- Caveira -->
+  <path d="M50 20C35 20 25 30 25 45C25 50 27 55 30 58V65C30 70 34 74 39 74H61C66 74 70 70 70 65V58C73 55 75 50 75 45C75 30 65 20 50 20Z" fill="currentColor" opacity="0.9"/>
+  <!-- Olhos -->
+  <circle cx="40" cy="45" r="5" fill="white"/>
+  <circle cx="60" cy="45" r="5" fill="white"/>
+  <!-- Nariz -->
+  <path d="M50 55L45 60L50 62L55 60Z" fill="white"/>
+  <!-- Boca -->
+  <path d="M40 65Q50 70 60 65" stroke="white" stroke-width="3" stroke-linecap="round" fill="none"/>
+</svg>
+
